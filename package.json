@@ -4,7 +4,12 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build:api": "pnpm --filter api build",
+    "build:web": "pnpm --filter web build",
+    "db:generate": "prisma generate",
+    "db:migrate:deploy": "prisma migrate deploy",
+    "start:api": "pnpm --filter api start:prod",
+    "test:api": "pnpm --filter api exec jest --runInBand"
   },
   "keywords": [],
   "author": "",
@@ -15,6 +20,9 @@
       "version": "^11.18.0",
       "onFail": "download"
     }
+  },
+  "engines": {
+    "node": ">=22.13.0"
   },
   "type": "module",
   "devDependencies": {

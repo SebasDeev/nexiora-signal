@@ -65,5 +65,6 @@ generated/prisma/
 # Application uploads
 # ===========================
 apps/api/uploads/
+uploads/
 .env
 .env

@@ -15,8 +15,19 @@ describe('AppController', () => {
   });
 
   describe('root', () => {
-    it('should return "Hello World!"', () => {
-      expect(appController.getHello()).toBe('Hello World!');
+    it('identifies the Nexiora API', () => {
+      expect(appController.getHello()).toBe('Nexiora Signal API');
+    });
+  });
+
+  describe('health', () => {
+    it('returns a healthy service response', () => {
+      expect(appController.getHealth()).toEqual(
+        expect.objectContaining({
+          status: 'ok',
+          service: 'nexiora-signal-api',
+        }),
+      );
     });
   });
 });
