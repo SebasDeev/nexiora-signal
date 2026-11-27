@@ -31,7 +31,7 @@ Tras el primer inicio correcto, elimina `ADMIN_INITIAL_PASSWORD` del servicio. L
 
 ## 3. Vercel
 
-1. Importa el mismo repositorio en Vercel. Mantén la raíz del proyecto en el repositorio; `vercel.json` construye automáticamente `apps/web`.
+1. Importa el mismo repositorio en Vercel con `apps/web` como directorio raíz; su `vercel.json` construye la aplicación Vite automáticamente.
 2. En **Settings → Environment Variables**, añade para Production, Preview y Development:
 
    ```
